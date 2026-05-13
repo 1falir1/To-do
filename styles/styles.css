@@ -1,0 +1,95 @@
+body {
+    background-color: black;
+    justify-items: center;
+    max-width: 600px;
+    margin: 0 auto;
+    font-weight: bold;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+button {
+    padding: 0;
+}
+
+li {
+    list-style: none;
+}
+
+h1, p {
+    color: white;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+.form-input {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 10px;
+    margin-bottom: 50px;
+}
+
+.form-element {
+    box-sizing: border-box;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    padding: 20px;
+    background-color: white;
+}
+
+.input__text, .input__button {
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.items-container {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+
+.to-do__item {
+    box-sizing: border-box;
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 35px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr auto auto auto;
+    gap: 15px;
+    align-items: center;
+}
+
+.to-do__item-text {
+    font-size: 25px;
+    color: white;
+    word-break: break-word;
+    max-width: 100%;   
+}
+
+.to-do__item-button {
+    background: none;
+    border: none;
+    background-size: cover;
+    filter: brightness(0) invert(0.8);
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+
+.to-do__item-button_type_edit {
+    background-image: url('../images/edit-icon.png');
+}
+
+.to-do__item-button_type_duplicate {
+    background-image: url('../images/copy-icon.png');
+}
+
+.to-do__item-button_type_delete {
+    background-image: url('../images/delete-icon.png');
+}
